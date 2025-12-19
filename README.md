@@ -12,7 +12,7 @@ Hi, I’m Haikal — a technical practitioner who also teaches while actively gr
 ![](https://nirzak-streak-stats.vercel.app/?user=if-haikal&theme=default_repocard&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=if-haikal&theme=default_repocard&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
+<!-- ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=if-haikal&theme=default_repocard&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
@@ -22,6 +22,4 @@ Hi, I’m Haikal — a technical practitioner who also teaches while actively gr
 ![](https://github-contributor-stats.vercel.app/api?username=if-haikal&limit=5&theme=swift&combine_all_yearly_contributions=true)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=if-haikal&icon=2&color=5)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[![](https://visitcount.itsvg.in/api?id=if-haikal&icon=2&color=5)](https://visitcount.itsvg.in) -->
